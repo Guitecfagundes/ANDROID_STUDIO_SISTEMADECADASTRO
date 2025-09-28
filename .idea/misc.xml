@@ -1,0 +1,27 @@
+<project version="4">
+  <component name="CMakeSettings">
+    <configurations>
+      <configuration PROFILE_NAME="Debug" CONFIG_NAME="Debug" />
+    </configurations>
+  </component>
+  <component name="ExternalStorageConfigurationManager" enabled="true" />
+  <component name="ProjectRootManager" version="2" languageLevel="JDK_17" default="true" project-jdk-name="jbr-17" project-jdk-type="JavaSDK">
+    <output url="file://$PROJECT_DIR$/build/classes" />
+  </component>
+  <component name="ProjectType">
+    <option name="id" value="Android" />
+  </component>
+  <component name="SpeachMePersistentService">
+    <option name="autoCompleteMode" value="All speaches" />
+    <option name="login" value="" />
+    <option name="microphone" value="Driver de captura de som primário" />
+    <option name="password" value="" />
+    <option name="screen" value="Main screen" />
+    <option name="screenPerformRecording" value="Limited bandwidth" />
+    <option name="speachPrefix" value="spm" />
+    <option name="stepPrefix" value="step" />
+    <option name="url" value="" />
+    <option name="visibiliteCours" value="Public" />
+    <option name="webcam" value="Disabled" />
+  </component>
+</project>
